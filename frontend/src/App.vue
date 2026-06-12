@@ -242,7 +242,6 @@ onUnmounted(() => {
           </div>
           <!-- NEW CUSTOMER FORM END -->
 
-         
           /button>
           <button
             @click="submitQuote"
@@ -523,7 +522,9 @@ onUnmounted(() => {
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
   border: 1px solid #f1f5f9;
 }
 .product-card:hover {
